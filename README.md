@@ -1,4 +1,4 @@
-# Lifafa — TileBac Outer Membrane Continuity & Gap Measurement
+# Lifafa - TileBac Outer Membrane Continuity & Gap Measurement
 
 Lifafa extends the [TileBac Membrane Continuity Hackathon](https://github.com/Sireesiru/TileBac-Membrane-Continuity-Hackathon/tree/0c31dc2edc0959ba440331ce800de4b5ffb21dbe) benchmark toward automated, reproducible quantification of predicted outer membrane (OM) interruptions in ultralow-dose cryo-EM images of bacterial cell envelopes.
 
